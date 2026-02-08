@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mecca Truck & Dumper | Heavy Vehicles & Auto Parts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#f8fafc;color:#0f172a;line-height:1.6}
+    .container{max-width:1200px;margin:auto;padding:0 20px}
+
+    header{background:#020617;color:#fff;position:sticky;top:0;z-index:100}
+    nav{display:flex;justify-content:space-between;align-items:center;height:70px;flex-wrap:wrap}
+    nav h1{font-size:22px;font-weight:600}
+    nav ul{list-style:none;display:flex;gap:25px;flex-wrap:wrap}
+    nav a{color:#fff;text-decoration:none;font-weight:500;transition:.3s}
+    nav a:hover{color:#38bdf8}
+
+    .hero{
+      background:linear-gradient(rgba(2,6,23,.75),rgba(2,6,23,.75)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color:#fff;padding:120px 20px;text-align:center
+    }
+    .hero h2{font-size:36px;font-weight:700;max-width:700px;margin:auto}
+    .hero p{margin:20px 0;font-size:18px;max-width:600px;margin:auto}
+    .btn{display:inline-block;background:#38bdf8;color:#020617;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;transition:.3s}
+    .btn:hover{background:#0ea5e9;color:#fff}
+
+    section{padding:80px 0}
+    section h3{text-align:center;font-size:34px;margin-bottom:15px}
+    section .sub{text-align:center;color:#475569;margin-bottom:50px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+    .card{background:#fff;padding:25px;border-radius:18px;box-shadow:0 20px 40px rgba(0,0,0,.08);transition:.3s;text-align:center}
+    .card:hover{transform:translateY(-8px)}
+    .card img{width:100%;border-radius:12px;margin-bottom:15px;object-fit:cover;height:200px}
+    .card h4{font-size:22px;margin-bottom:10px}
+    .card p{color:#475569}
+
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .about div p{color:#475569}
+
+    .contact-box{background:#020617;color:#fff;border-radius:20px;padding:50px;text-align:center}
+    .contact-box p{margin:10px 0}
+
+    footer{background:#020617;color:#cbd5f5;padding:25px 0;text-align:center}
+
+    @media(max-width:900px){
+      .hero h2{font-size:28px}
+      .about{grid-template-columns:1fr}
+      nav ul{flex-direction:column;gap:15px;width:100%;margin-top:10px}
+    }
+
+    @media(max-width:600px){
+      .hero{padding:80px 20px}
+      .hero h2{font-size:24px}
+      .hero p{font-size:16px}
+      .card img{height:180px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <h1>Mecca Truck & Dumper</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#dumpers">Dumpers</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="home">
+  <div class="container">
+    <h2>Trusted Truck & Dumper Business in Pakistan</h2>
+    <p>We deal in heavy trucks, dumpers, and genuine auto parts with quality assurance and complete customer satisfaction.</p>
+    <a href="#contact" class="btn">Contact Now</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+    <h3>Our Services</h3>
+    <p class="sub">Reliable solutions for heavy vehicle needs</p>
+    <div class="grid">
+      <div class="card">
+        <h4>Truck Sales</h4>
+        <p>New and used heavy trucks available with verified condition and best market prices.</p>
+      </div>
+      <div class="card">
+        <h4>Dumper Sales</h4>
+        <p>All types of dumpers suitable for construction and industrial work.</p>
+      </div>
+      <div class="card">
+        <h4>Auto Parts</h4>
+        <p>Original and reliable spare parts for trucks and dumpers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dumpers">
+  <div class="container">
+    <h3>Our Dumpers</h3>
+    <p class="sub">Daily updated dumper gallery</p>
+    <div class="grid" id="dumper-gallery">
+      <div class="card">
+        <img src="pic (1).png" alt="Dumper 1">
+        <h4>Dumper Name 1</h4>
+        <p>Short description for dumper 1.</p>
+      </div>
+      <div class="card">
+        <img src="pic (2).png" alt="Dumper 2">
+        <h4>Dumper Name 2</h4>
+        <p>Short description for dumper 2.</p>
+      </div>
+      <div class="card">
+        <img src="pic (3).png" alt="Dumper 3">
+        <h4>Dumper Name 3</h4>
+        <p>Short description for dumper 3.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="container">
+    <h3>Our Team</h3>
+    <p class="sub">Meet our professional admins</p>
+    <div class="grid">
+      <div class="card">
+        <img src="buss 1.jfif" alt="Admin 1" style="border-radius:50%">
+        <h4>Admin 1</h4>
+        <p>Role: Manager</p>
+      </div>
+      <div class="card">
+        <img src="buss 2.jfif" alt="Admin 2" style="border-radius:50%">
+        <h4>Admin 2</h4>
+        <p>Role: Sales</p>
+      </div>
+      <div class="card">
+        <img src="buss 3.jfif" alt="Admin 3" style="border-radius:50%">
+        <h4>Admin 3</h4>
+        <p>Role: Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <h3>Contact Us</h3>
+      <p><strong>Phone:</strong> 03XXXXXXXXX</p>
+      <p><strong>Email:</strong> info@meccatruck.com</p>
+      <p><strong>Location:</strong> Pakistan</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mecca Truck & Dumper. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
